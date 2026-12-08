@@ -1,9 +1,6 @@
 {
-  "name": "US Cloud Desktop",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
-  },
+  "name": "Cloud Desktop",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "postStartCommand": "docker start desktop || docker run -d --name desktop --restart unless-stopped --shm-size=1gb -p 3000:3000 lscr.io/linuxserver/webtop:ubuntu-xfce",
   "forwardPorts": [3000]
 }
